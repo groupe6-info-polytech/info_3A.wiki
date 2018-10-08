@@ -1,0 +1,1 @@
+Nous nous sommes retrouvés le lundi 8 Octobre à 16h afin de faire les algorithmes, tout le monde était présent et cela s'est bien déroulé
